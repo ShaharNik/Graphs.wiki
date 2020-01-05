@@ -14,7 +14,7 @@ For more information about our data stracture, you can click the links below:
 [Weighted  graph](http://www.mathcs.emory.edu/~cheung/Courses/171/Syllabus/11-Graph/weighted.html)
 
 ## DGraph functions
-1) **getNode(int key)** -  return the data of the edge (src,dest), null if none.
+1) **getNode(int key)** -  returns the data of the edge (src,dest), null if none.
 
 2) **getEdge(int src, int dest)** - Add a new node to the graph with the given node_data.
 
@@ -28,18 +28,17 @@ For more information about our data stracture, you can click the links below:
 
 7) **node_data removeNode(int key)** - Delete the edge from the graph.
 
-8) **edge_data removeEdge(int src, int dest)** - return the number of vertices (nodes) in the graph.
+8) **edge_data removeEdge(int src, int dest)** - returns the number of vertices (nodes) in the graph.
 
-9) **nodeSize()** - return the number of edges (assume directional graph).
+9) **nodeSize()** - returns the number of edges (assume directional graph).
 
-10) **edgeSize()** - return the Mode Count - for testing changes in the graph.
+10) **edgeSize()** - returns the Mode Count - for testing changes in the graph.
 
-11) **getMC()** - ....
-
-
+11) **getMC()** -  return how many changes have been made on the particular graph.
 
 
- Our data stracture for the graph is
 
+
+ 
 
 ![graph](https://upload.wikimedia.org/wikipedia/commons/b/bc/CPT-Graphs-directed-weighted-ex1.svg)
